@@ -41,8 +41,8 @@ CoordPose-6D/
 Clone the repository and install the required dependencies:
 
 ```bash
-git clone [https://github.com/your-username/CoordPose-6D.git](https://github.com/your-username/CoordPose-6D.git)
-cd CoordPose-6D
+git clone [https://github.com/TruongLamNhutAI/6D-Pose-Estimation.git](https://github.com/TruongLamNhutAI/6D-Pose-Estimation.git)
+cd 6D-Pose-Estimation
 pip install -r requirements.txt
 
 ```
