@@ -1,4 +1,3 @@
-```markdown
 # CoordPose-6D: RGB-D Object Pose Estimation in Cluttered Scenes 🚀
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
